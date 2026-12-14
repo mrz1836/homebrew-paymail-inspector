@@ -5,28 +5,28 @@
 class PaymailInspector < Formula
   desc "Inspect, validate and resolve paymail addresses and domains"
   homepage "https://github.com/mrz1836/paymail-inspector"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.5.0/paymail-inspector_0.5.0_darwin_amd64.tar.gz"
-      sha256 "d5b43d3ce51eba44e2e3362017678da9ebc5d6042a2cf44b02a2875e7a45077a"
+      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.6.0/paymail-inspector_0.6.0_darwin_amd64.tar.gz"
+      sha256 "33d95719bb31d11825f0144ebbda65c0c163b507b3e41cf19389890416f1a1df"
     end
     on_arm do
-      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.5.0/paymail-inspector_0.5.0_darwin_arm64.tar.gz"
-      sha256 "b678db632919cc79c330ea84f26bd3a85fca45951752e5a24b54ede206059027"
+      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.6.0/paymail-inspector_0.6.0_darwin_arm64.tar.gz"
+      sha256 "a79ec84fc1f9cb72b13eeeb421369cf8efd892bc0c84c6647a9ab055d4b005aa"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.5.0/paymail-inspector_0.5.0_linux_amd64.tar.gz"
-      sha256 "86e9c2c4d38c544f154d8d42b33af736eda407a855f9559bb22e832b79f31ade"
+      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.6.0/paymail-inspector_0.6.0_linux_amd64.tar.gz"
+      sha256 "ff12a58cbc2ab1dbfc4143544e6d501b0aca03569186cd7eb92772261e725dd1"
     end
     on_arm do
-      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.5.0/paymail-inspector_0.5.0_linux_arm64.tar.gz"
-      sha256 "205fe3eb467ef903d4a2d9a771fe689025b400643eec3ed0415ee9225518fd54"
+      url "https://github.com/mrz1836/paymail-inspector/releases/download/v0.6.0/paymail-inspector_0.6.0_linux_arm64.tar.gz"
+      sha256 "be6eb4b319aff6fa399d17ddc60338a7a98138e934bae76fb1938f011dfa5e7c"
     end
   end
 
